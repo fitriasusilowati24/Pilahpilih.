@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<head>
+    <title>Pilahpilih | Review</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/review.css">
+    <link rel="stylesheet" href="css/loginmodal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <input type="checkbox" id="login-toggle" class="login-toggle">
+    <input type="checkbox" id="signup-toggle" class="signup-toggle">
+    <header>
+        <input type="checkbox" id="toggler"><label for="toggler" class="fas fa-bars"></label>
+        <a href="index.html" class="logo">Pilahpilih<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            
+            <div class="dropdown">
+    <a href="products.html" class="dropbutton">products</a>
+    <div class="dropdown-content">
+        <div class="row">
+            <div class="column">
+                <h4><a href="fashion.html">FASHION</a></h4>
+            </div>
+            <div class="column">
+                <h4><a href="living.html">LIVING</a></h4>
+            </div>
+            <div class="column">
+                <h4><a href="art.html">ART</a></h4>
+            </div>
+        </div>
+    </div>
+</div>
+            <a href="review.html">review</a>
+        </nav>
+        <div class="icons">
+            <a href="wishlist.html" class="fas fa-heart" title="Wishlist"></a>
+            <a href="keranjang.html" class="fas fa-shopping-cart" title="Keranjang"></a>
+            <label for="login-toggle" class="fas fa-user" title="Akun"></label>
+        </div>
+    </header>
+
+        <div class="login-modal">
+        <div class="modal-content">
+            <label for="login-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Masuk akun Pilahpilih untuk beli & nego</h2>
+            <p>Belum punya akun? <label for="signup-toggle" class="modal-link">Daftar</label></p>
+
+            <button type="button" class="google-btn"><i class="fab fa-google"></i> Masuk lewat Google</button>
+
+            <div class="divider"><span>atau</span></div>
+
+            <form>
+                <label for="username">Username atau email</label>
+                <input type="text" id="username" placeholder="Username atau email">
+
+                <label for="password">Password</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+
+                <a href="#" class="forgot">Lupa password?</a>
+                <button type="submit" class="login-btn">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="signup-modal">
+        <div class="modal-content">
+            <label for="signup-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Buat akun Pilahpilih</h2>
+            <p>Sudah punya akun? <label for="signup-toggle" class="modal-link">Login</label></p>
+
+            <form>
+                <label for="fullname">Nama lengkap</label>
+                <input type="text" id="fullname" placeholder="Nama lengkap">
+
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="Email">
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Password">
+
+                <button type="submit" class="login-btn">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <section class="review" id="review">
+            <h1 class="heading">customer's <span>review</span></h1>
+            <div class="box-container">
+                <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Pelayanannya cepat dan barangnya sesuai dengan foto.</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Isna</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+                <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Banyak pilihan unik dengan harga yang terjangkau.</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Afrida</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+                <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Pengalaman belanja thrift yang menyenangkan.</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Fitria</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+
+                   <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Packingnya Rapi</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Nana</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+                   <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Sehari produknya sudah di tangan</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Agung</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+                   <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Masih ada nodanya, tapi dikirimnya dalam kondisi wangi</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Eni</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+
+
+                
+                    <div class="box-container-2">
+                    <div class="box">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Bajunya wangui dan masih baru</p>
+                    <div class="user">
+                        <div class="user-info">
+                            <h3>Rio Ari</h3>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="icons-container">
+        <div class="icons"><i class="fas fa-shipping-fast"></i>
+            <div class="info">
+                <h3>free delivery</h3>
+                <span>on all orders</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-undo"></i>
+            <div class="info">
+                <h3>10 days returns</h3>
+                <span>moneyback guarantee</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-gift"></i>
+            <div class="info">
+                <h3>offer & gift</h3>
+                <span>on all orders</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-lock"></i>
+            <div class="info">
+                <h3>secure payment</h3>
+                <span>protected by paypal</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="index.html">home</a>
+                <a href="about.html">about</a>
+                <a href="products.html">product</a>
+                <a href="review.html">review</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"><i class="fab fa-facebook-f"></i>facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"><i class="fab fa-instagram"></i>instagram</a>
+                <a href="#"><i class="fab fa-linkedin-in"></i>linkedin</a>
+            </div>
+        </div>
+        <div class="credit">created by Kelompok 9 | all rights reserved!
+            <br>
+            <p><span>Kelompok 9: Afrida Tri Arianti (443241057) | Isna Saumia (443241060) | Fitria Susilowati (443241065) </span></p>
+        </div>
+    </footer>
+</body>
+</html>

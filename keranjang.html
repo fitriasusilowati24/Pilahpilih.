@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pilahpilih | Keranjang</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/keranjang.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/loginmodal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="cart-page">
+    <input type="checkbox" id="login-toggle" class="login-toggle">
+    <input type="checkbox" id="signup-toggle" class="signup-toggle">
+
+    <header>
+        <input type="checkbox" id="toggler">
+        <label for="toggler" class="fas fa-bars" aria-label="Buka Menu"></label>
+        
+        <a href="index.html" class="logo">Pilahpilih<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <div class="dropdown">
+                <a href="products.html">products</a>
+                <div class="dropdown-content">
+                    <div class="row">
+                        <div class="column">
+                            <h4><a href="fashion.html">FASHION</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="living.html">LIVING</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="art.html">ART</a></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="review.html">review</a>
+        </nav>
+        <div class="icons">
+            <a href="wishlist.html" class="fas fa-heart"></a>
+            <a href="keranjang.html" class="fas fa-shopping-cart cart-link" aria-label="Buka keranjang"></a>
+            <label for="login-toggle" class="fas fa-user" title="Akun"></label>
+        </div>
+    </header>
+
+    <div class="login-modal">
+        <div class="modal-content">
+            <label for="login-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Masuk akun Pilahpilih untuk beli & nego</h2>
+            <p>Belum punya akun? <label for="signup-toggle" class="modal-link">Daftar</label></p>
+
+            <button type="button" class="google-btn"><i class="fab fa-google"></i> Masuk lewat Google</button>
+
+            <div class="divider"><span>atau</span></div>
+
+            <form>
+                <label for="username">Username atau email</label>
+                <input type="text" id="username" placeholder="Username atau email">
+
+                <label for="password">Password</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+
+                <a href="#" class="forgot">Lupa password?</a>
+                <button type="submit" class="login-btn">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="signup-modal">
+        <div class="modal-content">
+            <label for="signup-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Buat akun Pilahpilih</h2>
+            <p>Sudah punya akun? <label for="signup-toggle" class="modal-link">Login</label></p>
+
+            <form>
+                <label for="fullname">Nama lengkap</label>
+                <input type="text" id="fullname" placeholder="Nama lengkap">
+
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="Email">
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Password">
+
+                <button type="submit" class="login-btn">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+    <main class="cart-main">
+        <h1 class="cart-title">Keranjang</h1>
+
+        <!-- RADIO BUTTON TERSEMBUNYI DENGAN NAME YANG SAMA -->
+        <input type="radio" name="cart_item" id="p-none" checked style="display:none;">
+        <input type="radio" name="cart_item" id="p" style="display:none;">
+        <input type="radio" name="cart_item" id="p2" style="display:none;">
+        <input type="radio" name="cart_item" id="p3" style="display:none;">
+        <input type="radio" name="cart_item" id="p4" style="display:none;">
+        <input type="radio" name="cart_item" id="p5" style="display:none;">
+        <input type="radio" name="cart_item" id="p6" style="display:none;">
+        <input type="radio" name="cart_item" id="p7" style="display:none;">
+        <input type="radio" name="cart_item" id="p8" style="display:none;">
+        <input type="radio" name="cart_item" id="p9" style="display:none;">
+        <input type="radio" name="cart_item" id="p10" style="display:none;">
+        <input type="radio" name="cart_item" id="p11" style="display:none;">
+        <input type="radio" name="cart_item" id="p12" style="display:none;">
+
+        <div class="cart-card">
+            <section class="cart-list" aria-label="Daftar produk di keranjang">
+                <!-- Produk 1 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p1').checked = true">
+                    </label>
+                    <img src="image/clothing.jpeg" alt="Clothing" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Miu Miu Wool Fair Isle Cardigan (Rosa)</h2>
+                        <p class="cart-item-price">Rp 23.300.000</p>
+                        <p class="cart-item-size">Ukuran: M</p>
+                    </div>
+                </article>
+
+                <!-- Produk 2 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p2').checked = true">
+                    </label>
+                    <img src="image/footware.jpeg" alt="footware" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Loro Piana Summer Charms Walk Loafers</h2>
+                        <p class="cart-item-price">Rp 18.900.000</p>
+                        <p class="cart-item-size">Ukuran: 39</p>
+                    </div>
+                </article>
+
+                <!-- Produk 3 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p3').checked = true">
+                    </label>
+                    <img src="image/bags.jpeg" alt="Bags" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Palio Vintage Patchwork Leather Handbag</h2>
+                        <p class="cart-item-price">Rp 540.000</p>
+                        <p class="cart-item-size">Ukuran: One Size</p>
+                    </div>
+                </article>
+
+                <!-- Produk 4 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p4').checked = true">
+                    </label>
+                    <img src="image/outerware.jpeg" alt="outerware" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Zara Wool Blend Short Coat</h2>
+                        <p class="cart-item-price">Rp 800.000</p>
+                        <p class="cart-item-size">Ukuran: L</p>
+                    </div>
+                </article>
+
+                <!-- Produk 5 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p5').checked = true">
+                    </label>
+                    <img src="image/furniture.jpeg" alt="Furniture" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Mattress/Kasur Spring Air Euphoria (Fullset)</h2>
+                        <p class="cart-item-price">Rp 10.000.000</p>
+                        <p class="cart-item-size">Ukuran: 180x200 cm</p>
+                    </div>
+                </article>
+
+                <!-- Produk 6 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p6').checked = true">
+                    </label>
+                    <img src="image/kitchen set.jpeg" alt="kitchenware" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Evcrierh Corrugated Kitchen Knife Set 6 in 1</h2>
+                        <p class="cart-item-price">Rp 97.000</p>
+                        <p class="cart-item-size">Ukuran: Standard Set</p>
+                    </div>
+                </article>
+
+                <!-- Produk 7 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p7').checked = true">
+                    </label>
+                    <img src="image/electonik.jpeg" alt="elektronik" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Apple MacBook Neo Blush 256 GB</h2>
+                        <p class="cart-item-price">Rp 10.749.000</p>
+                        <p class="cart-item-size">Ukuran: 13 Inch</p>
+                    </div>
+                </article>
+
+                <!-- Produk 8 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p8').checked = true">
+                    </label>
+                    <img src="image/home decor.jpeg" alt="home decor" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Wavy Standing Mirror</h2>
+                        <p class="cart-item-price">Rp 388.000</p>
+                        <p class="cart-item-size">Ukuran: 160x50 cm</p>
+                    </div>
+                </article>
+
+                <!-- Produk 9 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p9').checked = true">
+                    </label>
+                    <img src="image/buku laut bercerita.jpeg" alt="books" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Laut Bercerita</h2>
+                        <p class="cart-item-price">Rp 75.000</p>
+                        <p class="cart-item-size">Ukuran: Soft Cover</p>
+                    </div>
+                </article>
+
+                <!-- Produk 10 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p10').checked = true">
+                    </label>
+                    <img src="image/lukisan.jpeg" alt="paintings" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Lukisan Ikan KoiKarper Hitam (Higoi) Bergaya Nihonga</h2>
+                        <p class="cart-item-price">Rp 2.500.000</p>
+                        <p class="cart-item-size">Ukuran: 60x80 cm</p>
+                    </div>
+                </article>
+
+                <!-- Produk 11 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p11').checked = true">
+                    </label>
+                    <img src="image/kaligrafi.jpeg" alt="kaligrafi" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Kaligrafi Ayat Kursi</h2>
+                        <p class="cart-item-price">Rp 750.000</p>
+                        <p class="cart-item-size">Ukuran: 50x100 cm</p>
+                    </div>
+                </article>
+
+                <!-- Produk 12 -->
+                <article class="cart-item">
+                    <label>
+                        <input type="radio" name="cart_ui" class="product-check" onclick="document.getElementById('p12').checked = true">
+                    </label>
+                    <img src="image/collectibles.jpeg" alt="vinyl" class="cart-item-img">
+                    <div class="cart-item-info">        
+                        <h2>Classic Vintage Gramophone Vinyl Record</h2>
+                        <p class="cart-item-price">Rp 898.000</p>
+                        <p class="cart-item-size">Ukuran: Standard</p>
+                    </div>
+                </article>
+            </section>
+                
+            <aside class="cart-summary" aria-label="Ringkasan keranjang">            
+                <!-- KUMPULAN TOMBOL CHECKOUT -->
+                <div class="checkout-btn-group">
+                    <a href="checkout.html" class="checkout-link btn-default">Lanjut ke Checkout</a>
+                    <a href="checkout.html" class="checkout-link btn-p1">Lanjut ke Checkout</a>
+                    <a href="checkout2.html" class="checkout-link btn-p2">Lanjut ke Checkout</a>
+                    <a href="checkout3.html" class="checkout-link btn-p3">Lanjut ke Checkout</a>
+                    <a href="checkout4.html" class="checkout-link btn-p4">Lanjut ke Checkout</a>
+                    <a href="checkout5.html" class="checkout-link btn-p5">Lanjut ke Checkout</a>
+                    <a href="checkout6.html" class="checkout-link btn-p6">Lanjut ke Checkout</a>
+                    <a href="checkout7.html" class="checkout-link btn-p7">Lanjut ke Checkout</a>
+                    <a href="checkout8.html" class="checkout-link btn-p8">Lanjut ke Checkout</a>
+                    <a href="checkout9.html" class="checkout-link btn-p9">Lanjut ke Checkout</a>
+                    <a href="checkout10.html" class="checkout-link btn-p10">Lanjut ke Checkout</a>
+                    <a href="checkout11.html" class="checkout-link btn-p11">Lanjut ke Checkout</a>
+                    <a href="checkout12.html" class="checkout-link btn-p12">Lanjut ke Checkout</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>

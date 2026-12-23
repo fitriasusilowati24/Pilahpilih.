@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Pilahpilih | Checkout - Classic Gramophone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/keranjang.css">
+    <link rel="stylesheet" href="css/loginmodal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="cart-page">
+    <input type="checkbox" id="login-toggle" class="login-toggle">
+    <input type="checkbox" id="signup-toggle" class="signup-toggle">
+
+    <header>
+        <input type="checkbox" id="toggler"><label for="toggler" class="fas fa-bars"></label>
+        <a href="index.html" class="logo">Pilahpilih<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <div class="dropdown">
+                <a href="products.html" class="dropbutton">products</a>
+                <div class="dropdown-content">
+                    <div class="row">
+                        <div class="column">
+                            <h4><a href="fashion.html">FASHION</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="living.html">LIVING</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="art.html">ART</a></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="review.html">review</a>
+        </nav>
+        <div class="icons">
+            <a href="wishlist.html" class="fas fa-heart"></a>
+            <a href="keranjang.html" class="fas fa-shopping-cart cart-link" aria-label="Buka keranjang"></a>
+            <label for="login-toggle" class="fas fa-user" title="Akun"></label>
+        </div>
+    </header>
+
+    <div class="login-modal">
+        <div class="modal-content">
+            <label for="login-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Masuk akun Pilahpilih untuk beli & nego</h2>
+            <p>Belum punya akun? <label for="signup-toggle" class="modal-link">Daftar</label></p>
+            <button type="button" class="google-btn"><i class="fab fa-google"></i> Masuk lewat Google</button>
+            <div class="divider"><span>atau</span></div>
+            <form>
+                <label for="username">Username atau email</label>
+                <input type="text" id="username" placeholder="Username atau email">
+                <label for="password">Password</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+                <a href="#" class="forgot">Lupa password?</a>
+                <button type="submit" class="login-btn">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="signup-modal">
+        <div class="modal-content">
+            <label for="signup-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Buat akun Pilahpilih</h2>
+            <p>Sudah punya akun? <label for="signup-toggle" class="modal-link">Login</label></p>
+            <form>
+                <label for="fullname">Nama lengkap</label>
+                <input type="text" id="fullname" placeholder="Nama lengkap">
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="Email">
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Password">
+                <button type="submit" class="login-btn">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+    <main class="checkout-main checkout" id="checkout">
+        <h1 class="cart-title">Checkout</h1>
+        <div class="checkout-layout">
+            <section class="checkout-box checkout-form-box">
+                <h2>Informasi Pengiriman</h2>
+                <form id="checkout-form" action="">
+                    <input type="text" placeholder="Nama Lengkap" class="box">
+                    <input type="email" placeholder="Email" class="box">
+                    <input type="tel" placeholder="Nomor Telepon" class="box">
+                    <input type="text" placeholder="Kota" class="box">
+                    <textarea class="box" placeholder="Alamat lengkap" cols="30" rows="10"></textarea>
+                </form>
+            </section>
+            <aside class="checkout-box checkout-summary">
+                <h2>Ringkasan Pesanan</h2>
+                <div class="summary-row"><span>Classic Vintage Gramophone Vinyl Record</span><strong>Rp 898.000</strong></div>
+                <div class="summary-row"><span>Ongkir</span><strong>Rp 5.000</strong></div>
+                <div class="summary-total"><span>Total</span>Rp 903.000</div>
+                <div class="payment-option">
+                    <input type="checkbox" id="qris-payment">
+                    <label for="qris-payment">Bayar dengan QRIS</label>
+                    <div class="qris-image">
+                        <img src="image/qris.jpeg" alt="Kode QRIS pembayaran">
+                    </div>
+                </div>
+                <input type="checkbox" id="order-complete" class="order-complete-toggle">
+                <label for="order-complete" class="button order-button">Pesan Sekarang</label>
+                <div class="order-complete-overlay">
+                    <div class="order-complete-notification">
+                        <label for="order-complete" class="notification-close" aria-label="Tutup">&times;</label>
+                        <i class="fas fa-check order-complete-icon"></i>
+                        <h2>Pesanan selesai!</h2>
+                        <p>Terima kasih, pesanan kamu berhasil dibuat.</p>
+                        <a href="index.html" class="button">Kembali ke Beranda</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>

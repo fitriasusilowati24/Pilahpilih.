@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 10rem;
+}
+
+.table-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto; 
+    text-align: center; 
+}
+
+
+.table-container h2 {
+    text-align: center; 
+    margin-bottom: 20px; 
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.table-container table {
+    margin: 0 auto; 
+    text-align: left;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 8px 12px;
+    text-align: left;
+    font-size: 14px;
+    word-break: break-word; 
+}
+
+th {
+    text-align: center;
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+.header-id {
+    width: 85%;
+}
+
+.col-jumlah {
+    width: 15%;
+    text-align: center;
+}
+
+.col-index {
+    width: 35px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.col-subindex {
+    width: 45px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.col-empty {
+    width: 45px;
+}

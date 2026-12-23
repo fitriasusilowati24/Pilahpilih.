@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<head>
+    <title>Pilahpilih | Fashion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/loginmodal.css">
+    <Link rel="stylesheet" href="css/product-details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <input type="checkbox" id="login-toggle" class="login-toggle">
+    <input type="checkbox" id="signup-toggle" class="signup-toggle">
+    <input type="checkbox" id="cart-toggle" class="cart-toggle">
+
+    <header>
+        <input type="checkbox" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+        <a href="index.html" class="logo">Pilahpilih<span>.</span></a>
+        
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            
+            <div class="dropdown">
+                <a href="products.html" class="dropbtn">products</a>
+                <div class="dropdown-content">
+                    <div class="row">
+                        <div class="column">
+                            <h4><a href="fashion.html">FASHION</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="living.html">LIVING</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="art.html">ART</a></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="review.html">review</a>
+        </nav>
+
+        <div class="icons">
+            <a href="wishlist.html" class="fas fa-heart" title="Wishlist"></a>
+            <a href="keranjang.html" class="fas fa-shopping-cart" title="Keranjang"></a>
+            <label for="login-toggle" class="fas fa-user" title="Akun"></label>
+        </div>
+    </header>
+
+        <div class="login-modal">
+        <div class="modal-content">
+            <label for="login-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Masuk akun Pilahpilih untuk beli & nego</h2>
+            <p>Belum punya akun? <label for="signup-toggle" class="modal-link">Daftar</label></p>
+
+            <button type="button" class="google-btn"><i class="fab fa-google"></i> Masuk lewat Google</button>
+
+            <div class="divider"><span>atau</span></div>
+
+            <form>
+                <label for="username">Username atau email</label>
+                <input type="text" id="username" placeholder="Username atau email">
+
+                <label for="password">Password</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+
+                <a href="#" class="forgot">Lupa password?</a>
+                <button type="submit" class="login-btn">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="signup-modal">
+        <div class="modal-content">
+            <label for="signup-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Buat akun Pilahpilih</h2>
+            <p>Sudah punya akun? <label for="signup-toggle" class="modal-link">Login</label></p>
+
+            <form>
+                <label for="fullname">Nama lengkap</label>
+                <input type="text" id="fullname" placeholder="Nama lengkap">
+
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="Email">
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Password">
+
+                <button type="submit" class="login-btn">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+<section class="products" id="fashion">
+        <h1 class="heading"> Fashion <span>Products</span> </h1>
+
+    <div class="filter-search-container">
+        <div class="search-box">
+            <input type="text" placeholder="Cari barang fashion preloved...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active">Semua</button>
+            <button class="filter-btn">Clothing</button>
+            <button class="filter-btn">Outerwear</button>
+            <button class="filter-btn">Footwear</button>
+            <button class="filter-btn">Bags</button>
+        </div>
+    </div>
+
+    <div class="box-container">
+         <div class="box">
+                <input type="checkbox" id="cart-toggle-1" class="cart-toggle">
+                <span class="discount">-10%</span>
+                
+                <div class="image">
+                    <a href="product-details.html" class="img-link">
+                        <img src="image/clothing.jpeg" alt="Clothing">
+                    </a>
+                    
+                    <div class="icons">
+                        <a href="wishlist.html" class="fas fa-heart" title="Wishlist"></a>
+                        <label for="cart-toggle-1" class="fas fa-shopping-cart cart-trigger" title="Keranjang"></label>
+                    </div>
+                </div>
+
+                <div class="cart-notification" role="dialog">
+                    <div class="cart-notification-card">
+                        <label for="cart-toggle-1" class="cart-notification-close">&times;</label>
+                        <div class="cart-notification-product">
+                            <img src="image/clothing.jpeg" alt="Clothing">
+                            <div>
+                                <strong>Miu Miu Wool Fair Isle Cardigan (Rosa)</strong>
+                                <p>Masuk ke keranjang</p>
+                            </div>
+                        </div>
+                        <span class="cart-notification-check">&#10003;</span>
+                        <a href="keranjang.html" class="cart-notification-button">Cek keranjang</a>
+                    </div>
+                </div>
+
+                <div class="content">
+                    <h3><a href="product-details.html">Miu Miu Wool Fair Isle Cardigan (Rosa)</a></h3>
+                    <div class="price"> Rp 23.300.000 <span>25.000.000</span> </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <input type="checkbox" id="cart-toggle-2" class="cart-toggle">
+                <span class="discount">-20%</span>
+                
+                <div class="image">
+                    <a href="product-details2.html" class="img-link">
+                        <img src="image/footware.jpeg" alt="footware">
+                    </a>
+                    <div class="icons">
+                        <a href="wishlist.html" class="fas fa-heart" title="Wishlist"></a>
+                        <label for="cart-toggle-2" class="fas fa-shopping-cart cart-trigger" title="Keranjang"></label>
+                    </div>
+                </div>
+
+                <div class="cart-notification" role="dialog">
+                    <div class="cart-notification-card">
+                        <label for="cart-toggle-2" class="cart-notification-close">&times;</label>
+                        <div class="cart-notification-product">
+                            <img src="image/footware.jpeg" alt="footware">
+                            <div>
+                                <strong>Loro Piana Summer Charms Walk Loafers</strong>
+                                <p>Masuk ke keranjang</p>
+                            </div>
+                        </div>
+                        <span class="cart-notification-check">&#10003;</span>
+                        <a href="keranjang.html" class="cart-notification-button">Cek keranjang</a>
+                    </div>
+                </div>
+
+                <div class="content">
+                    <h3><a href="product-details2.html"> Loro Piana Summer Charms Walk Loafers</a></h3>
+                    <div class="price"> Rp 18.900.000 <span> 20.000.000</span> </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <input type="checkbox" id="cart-toggle-3" class="cart-toggle">
+                <span class="discount">-15%</span>
+                
+                <div class="image">
+                    <a href="product-details3.html" class="img-link">
+                    <img src="image/bags.jpeg" alt="Bags"></a>
+                    <div class="icons">
+                        <a href="wishlist.html" class="fas fa-heart" title="Wishlist"></a>
+                        <label for="cart-toggle-3" class="fas fa-shopping-cart cart-trigger" title="Keranjang"></label>
+                    </div>
+                </div>
+
+                 <div class="cart-notification" role="dialog">
+                    <div class="cart-notification-card">
+                        <label for="cart-toggle-3" class="cart-notification-close" aria-label="Tutup notifikasi">&times;</label>
+                            <div class="cart-notification-product">
+                            <img src="image/bags.jpeg" alt="Bags">
+                            <div><strong>Palio Vintage Patchwork Leather Handbag </strong>
+                                <p>Produk Masuk ke keranjang.</p>
+                            </div>
+                        </div>
+                     <span class="cart-notification-check" aria-label="Berhasil">&#10003;</span>
+                     <a href="keranjang.html" class="cart-notification-button">Cek keranjang</a>
+                </div>
+             </div>
+
+                <div class="content">
+                     <h3><a href="product-details3.html">Palio Vintage Patchwork Leather Handbag </a></h3>
+                     <div class="price"> Rp 540.000 <span>650.000</span> </div>
+                </div> 
+            </div> 
+
+            <div class="box">
+                <input type="checkbox" id="cart-toggle-4" class="cart-toggle">
+                <span class="discount">-15%</span>
+                
+                <div class="image">
+                    <a href="product-details4.html" class="img-link">
+                    <img src="image/outerware.jpeg" alt="outerware"></a>
+                    <div class="icons">
+                        <a href="wishlist.html" class="fas fa-heart" title="Wishlist"></a>
+                        <label for="cart-toggle-4" class="fas fa-shopping-cart cart-trigger" title="Keranjang"></label>
+                    </div>
+                </div>
+
+                 <div class="cart-notification" role="dialog">
+                    <div class="cart-notification-card">
+                        <label for="cart-toggle-4" class="cart-notification-close" aria-label="Tutup notifikasi">&times;</label>
+                            <div class="cart-notification-product">
+                            <img src="image/outerware.jpeg" alt="outerware">
+                            <div><strong>Zara wool blend short coat</strong>
+                                <p>Masuk ke keranjang.</p>
+                            </div>
+                        </div>
+                     <span class="cart-notification-check" aria-label="Berhasil">&#10003;</span>
+                     <a href="keranjang.html" class="cart-notification-button">Cek keranjang</a>
+                </div>
+             </div>
+
+                <div class="content">
+                     <h3><a href="product-details4.html">Zara wool blend short coat</a></h3>
+                     <div class="price"> Rp. 800.000 <span>1.000.000</span> </div>
+                </div> 
+            </div>     
+          
+    </div> 
+</section> 
+
+<section class="icons-container">
+        <div class="icons"><i class="fas fa-shipping-fast"></i>
+            <div class="info">
+                <h3>free delivery</h3>
+                <span>on all orders</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-undo"></i>
+            <div class="info">
+                <h3>10 days returns</h3>
+                <span>moneyback guarantee</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-gift"></i>
+            <div class="info">
+                <h3>offer & gift</h3>
+                <span>on all orders</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-lock"></i>
+            <div class="info">
+                <h3>secure payment</h3>
+                <span>protected by paypal</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="index.html">home</a>
+                <a href="about.html">about</a>
+                <a href="products.html">product</a>
+                <a href="review.html">review</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"><i class="fab fa-facebook-f"></i>facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"><i class="fab fa-instagram"></i>instagram</a>
+                <a href="#"><i class="fab fa-linkedin-in"></i>linkedin</a>
+            </div>
+        </div>
+        <div class="credit">created by Kelompok 9 | all rights reserved!
+            <br>
+            <p><span>Kelompok 9: Afrida Tri Arianti (443241057) | Isna Saumia (443241060) | Fitria Susilowati (443241065) </span></p>
+        </div>
+    </footer>
+</body>
+</html>

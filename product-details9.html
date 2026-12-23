@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Pilahpilih | Detail Produk - Laut Bercerita</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product-details.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/keranjang.css">
+    <link rel="stylesheet" href="css/loginmodal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <input type="checkbox" id="login-toggle" class="login-toggle">
+    <input type="checkbox" id="signup-toggle" class="signup-toggle">
+    <input type="checkbox" id="cart-toggle" class="cart-toggle">
+
+    <header>
+        <input type="checkbox" id="toggler"><label for="toggler" class="fas fa-bars"></label>
+        <a href="index.html" class="logo">Pilahpilih<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <div class="dropdown">
+                <a href="products.html" class="dropbutton">products</a>
+                <div class="dropdown-content">
+                    <div class="row">
+                        <div class="column">
+                            <h4><a href="fashion.html">Fashion</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="living.html">Living</a></h4>
+                        </div>
+                        <div class="column">
+                            <h4><a href="art.html">Art</a></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="review.html">review</a>
+        </nav>
+        <div class="icons">
+            <a href="wishlist.html" class="fas fa-heart"></a>
+            <a href="keranjang.html" class="fas fa-shopping-cart"></a>
+            <label for="login-toggle" class="fas fa-user" aria-label="Login"></label>
+        </div>
+    </header>
+
+    <div class="login-modal">
+        <div class="modal-content">
+            <label for="login-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Masuk akun Pilahpilih untuk beli & nego</h2>
+            <p>Belum punya akun? <label for="signup-toggle" class="modal-link">Daftar</label></p>
+            <button type="button" class="google-btn"><i class="fab fa-google"></i> Masuk lewat Google</button>
+            <div class="divider"><span>atau</span></div>
+            <form>
+                <label for="about-username">Username atau email</label>
+                <input type="text" id="about-username" placeholder="Username atau email">
+                <label for="about-password">Password</label>
+                <div class="password-wrap">
+                    <input type="password" id="about-password" placeholder="Password">
+                </div>
+                <a href="#" class="forgot">Lupa password?</a>
+                <button type="submit" class="login-btn">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="signup-modal">
+        <div class="modal-content">
+            <label for="signup-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Buat akun Pilahpilih</h2>
+            <p>Sudah punya akun? <label for="signup-toggle" class="modal-link">Login</label></p>
+            <form>
+                <label for="about-fullname">Nama lengkap</label>
+                <input type="text" id="about-fullname" placeholder="Nama lengkap">
+                <label for="about-email">Email</label>
+                <input type="email" id="about-email" placeholder="Email">
+                <label for="about-signup-password">Password</label>
+                <input type="password" id="about-signup-password" placeholder="Password">
+                <button type="submit" class="login-btn">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="cart-notification" role="dialog" aria-label="Produk masuk ke keranjang">
+        <div class="cart-notification-card">
+            <label for="cart-toggle" class="cart-notification-close" aria-label="Tutup notifikasi">&times;</label>
+            <div class="cart-notification-product">
+                <img src="image/buku laut bercerita.jpeg" alt="Buku Laut Bercerita">
+                <div>
+                    <strong>Laut Bercerita</strong>
+                    <p>Masuk ke keranjang</p>
+                </div>
+            </div>
+            <span class="cart-notification-check" aria-label="Berhasil">&#10003;</span>
+            <a href="keranjang.html" class="cart-notification-button">Cek keranjang</a>
+        </div>
+    </div>
+
+    <main class="detail-page">
+        <p class="breadcrumb"><a href="products.html" class="back-to-products"><i class="fas fa-arrow-left"></i> Kembali ke produk</a><span>›</span></p>
+
+        <section class="product-detail">
+            <div class="gallery">
+                <div class="main-image">
+                    <img src="image/buku laut bercerita.jpeg" alt="Buku Laut Bercerita">
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1>Laut Bercerita - Leila S. Chudori</h1>
+                <p class="price">Rp 75.000</p>
+
+                <dl class="specifications">
+                    <div><dt>Penulis</dt><dd>Leila S. Chudori</dd></div>
+                    <div><dt>Penerbit</dt><dd>Kepustakaan Populer Gramedia</dd></div>
+                    <div><dt>Cover</dt><dd>Soft Cover</dd></div>
+                    <div><dt>Kondisi</dt><dd>Sangat Baik</dd></div>
+                    <div><dt>Bahasa</dt><dd>Indonesia</dd></div>
+                    <div><dt>Uploaded</dt><dd>1 hari yang lalu</dd></div>
+                </dl>
+
+                <div class="product-actions">
+                    <label for="cart-toggle" class="cart-button" aria-label="Tambah ke keranjang" role="button" tabindex="0"><i class="fas fa-shopping-cart"></i></label>
+                    <a href="checkout9.html" class="buy-button">Buy Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

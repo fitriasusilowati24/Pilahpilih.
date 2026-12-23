@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<head>
+    <title>Pilahpilih | Favorite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/wishlist.css">
+    <link rel="stylesheet" href="css/loginmodal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <input type="checkbox" id="login-t3oggle" class="login-toggle">
+    <input type="checkbox" id="signup-toggle" class="signup-toggle">
+
+    <header>
+        <input type="checkbox" id="toggler"><label for="toggler" class="fas fa-bars"></label>
+        <a href="index.html" class="logo">Pilahpilih<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <div class="dropdown">
+            <a href="products.html" class="dropbutton">products</a>
+                <div class="dropdown-content">
+                    <div class="row">
+                            <div class="column">
+                              <h4><a href="fashion.html">Fashion</a></h4>
+                            </div>
+
+                            <div class="column">
+                                <h4><a href="living.html">Living</a></h4>
+                            </div>
+                            <div class="column">
+                                <h4><a href="art.html">Art</a></h4>
+                            </div>
+                    </div>
+                </div>
+            </div>
+            <a href="review.html">review</a>
+        </nav>
+
+        <div class="icons">
+            <a href="wishlist.html" class="fas fa-heart"></a>
+            <a href="keranjang.html" class="fas fa-shopping-cart" title="Keranjang"></a>
+            <label for="login-toggle" class="fas fa-user" aria-label="Login"></label>
+        </div>
+    </header>
+ 
+    <div class="login-modal">
+        <div class="modal-content">
+            <label for="login-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Masuk akun Pilahpilih untuk beli & nego</h2>
+            <p>Belum punya akun? <label for="signup-toggle" class="modal-link">Daftar</label></p>
+
+            <button type="button" class="google-btn"><i class="fab fa-google"></i> Masuk lewat Google</button>
+
+            <div class="divider"><span>atau</span></div>
+
+            <form>
+                <label for="username">Username atau email</label>
+                <input type="text" id="username" placeholder="Username atau email">
+
+                <label for="password">Password</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" placeholder="Password">
+                </div>
+
+                <a href="#" class="forgot">Lupa password?</a>
+                <button type="submit" class="login-btn">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="signup-modal">
+        <div class="modal-content">
+            <label for="signup-toggle" class="close-modal" aria-label="Close">&times;</label>
+            <h2>Buat akun Pilahpilih</h2>
+            <p>Sudah punya akun? <label for="signup-toggle" class="modal-link">Login</label></p>
+
+            <form>
+                <label for="fullname">Nama lengkap</label>
+                <input type="text" id="fullname" placeholder="Nama lengkap">
+
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="Email">
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Password">
+
+                <button type="submit" class="login-btn">Daftar</button>
+            </form>
+        </div>
+    </div>
+
+<title>Tabel Hierarki Produk</title>
+</head>
+
+<!-- Bagian Navbar PilahPilih Kamu Ada Di Sini -->
+
+<!-- BUNGKUS TABEL DENGAN DIV INI -->
+ <div class="table-container">
+    <!-- Judul diletakkan di luar tag table, tetapi di dalam table-container -->
+    <h2>Tabel Produk</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th colspan="3" class="header-id">ID</th>
+                <th class="col-jumlah">Jumlah</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 1. FASHION -->
+            <tr>
+                <td rowspan="9" class="col-index">1</td>
+                <td colspan="2">Fashion</td>
+                <td class="col-jumlah">4</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">1.1</td>
+                <td>Clothing</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>1.1.1 Miu Miu Wool Fair Isle Cardigan (Rosa)</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">1.2</td>
+                <td>Outerwear</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>1.2.1 Zara Wool Blend Short Coat</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">1.3</td>
+                <td>Footwear</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>1.3.1 Loro Piana Summer Charms Walk Loafers</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">1.4</td>
+                <td>Bag</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>1.4.1 Palio Vintage Patchwork Leather Handbag</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+
+            <!-- 2. LIVING -->
+            <tr>
+                <td rowspan="9" class="col-index">2</td>
+                <td colspan="2">Living</td>
+                <td class="col-jumlah">4</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">2.1</td>
+                <td>Home Decor</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>2.1.1 Wavy Standing Mirror</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">2.2</td>
+                <td>Furniture</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>2.2.2 Mattress/Kasur Spring Air Euphoria (Fullset)</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">2.3</td>
+                <td>Kitchenware</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>2.3.1 Evcrierh Corrugated Kitchen Knife Set 6 in 1</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">2.4</td>
+                <td>Electronics</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>2.4.1 Apple MacBook Neo Blush 256 GB</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+
+            <!-- 3. ART -->
+            <tr>
+                <td rowspan="9" class="col-index">3</td>
+                <td colspan="2">Art</td>
+                <td class="col-jumlah">4</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">3.1</td>
+                <td>Books</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>3.1.1 Laut Bercerita</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">3.2</td>
+                <td>Paintings</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>3.2.1 Lukisan Ikan KoiKarper Hitam (Higoi) Bergaya Nihonga</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">3.3</td>
+                <td>Kaligrafi</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>3.3.1 Kaligrafi Ayat Kursi</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-subindex">3.4</td>
+                <td>Collectibles</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+            <tr>
+                <td class="col-empty"></td>
+                <td>3.4.1 Classic Vintage Gramophone Vinyl Record Vintage CD Player Retro FM</td>
+                <td class="col-jumlah">1</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+
+    <section class="icons-container">
+        <div class="icons"><i class="fas fa-shipping-fast"></i>
+            <div class="info">
+                <h3>free delivery</h3>
+                <span>on all orders</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-undo"></i>
+            <div class="info">
+                <h3>10 days returns</h3>
+                <span>moneyback guarantee</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-gift"></i>
+            <div class="info">
+                <h3>offer & gift</h3>
+                <span>on all orders</span>
+            </div>
+        </div>
+        <div class="icons"><i class="fas fa-lock"></i>
+            <div class="info">
+                <h3>secure payment</h3>
+                <span>protected by paypal</span>
+            </div>
+        </div>
+    </section>
+
+<footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="index.html">home</a>
+                <a href="about.html">about</a>
+                <a href="products.html">product</a>
+                <a href="review.html">review</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"><i class="fab fa-facebook-f"></i>facebook</a>
+                <a href="#"><i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"><i class="fab fa-instagram"></i>instagram</a>
+                <a href="#"><i class="fab fa-linkedin-in"></i>linkedin</a>
+            </div>
+        </div>
+        <div class="credit">created by Kelompok 9 | all rights reserved!
+            <br>
+            <p><span>Kelompok 9: Afrida Tri Arianti (443241057) | Isna Saumia (443241060) | Fitria Susilowati (443241065) </span></p>
+        </div>
+    </footer>
+</body>
+</html>
